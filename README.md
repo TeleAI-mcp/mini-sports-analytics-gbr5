@@ -1,2 +1,3 @@
-# mini-sports-analytics-gbr5
-Automated issue comment bot repository
+# Mini Sports Analytics Gbr5
+
+Automated issue comment bot repository.
